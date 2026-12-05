@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T01:02:42.175Z",
-  "date": "2026/12/04",
+  "generatedAt": "2026-12-05T07:39:07.281Z",
+  "date": "2026/12/05",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
-  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现9次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
+  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“财报与增长”，在已收录标题中出现7次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
-    "今日高频主题为“渠道与电商平台”，在已收录标题中出现9次。",
-    "今日高频主题为“新品与品牌营销”，在已收录标题中出现6次。",
-    "今日高频主题为“财报与增长”，在已收录标题中出现5次。",
+    "今日高频主题为“财报与增长”，在已收录标题中出现7次。",
+    "今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。",
+    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现5次。",
     "电商今日收录3条，是本次更新中动态最集中的赛道。",
     "本次内容来自公开 RSS 聚合，重要决策前应打开原文核对完整背景、数据口径与发布日期。"
   ],
@@ -16,11 +16,34 @@
     "优先阅读财报或业绩类新闻，记录增长来源、渠道变化与管理层措辞，训练商业分析能力。",
     "从“高”重要度内容中选1条，记录其对品牌、渠道、内容或转化的影响，积累面试可用行业观点。",
     "打开与你目标公司或平台相关的原文，提炼“发生了什么—为什么重要—我会怎么做”三段式笔记。",
-    "将今日新闻标题和链接复制到 ChatGPT，要求结合你的 Brand、E-commerce、Digital Marketing 与 Overseas Marketing 求职方向做深度小结。"
+    "将今日新闻标题和链接复制到 ChatGPT，要求结合你的 Brand、E-commerce、Digital Marketing 与 Overseas Marketing 求职方向做深度小结。",
+    "检查出海动态中的市场、渠道和本地化做法，补充到 Overseas Marketing 案例库。"
   ],
   "items": [
     {
-      "id": "rss-2026-12-04-1",
+      "id": "rss-2026-12-05-1",
+      "sector": "电商",
+      "title": "胡志明市两大电商平台四季度营收同比增长47.8%",
+      "source": "全球定制网",
+      "date": "2026/12/05",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByUHd2NFZhWkNKZDVnXzBiaFpWOEhzUjBtNXZGMjlMSzNoSktRc3g2NWdCcUlEMXp4NU9ZWkZhM3I3bDdjaTRwcWFqVTg3a00?oc=5",
+      "summary": "全球定制网发布了与“胡志明市两大电商平台四季度营收同比增长47.8%”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-05-2",
+      "sector": "电商",
+      "title": "TikTok Shop在美推付费会员，正面切入传统电商腹地",
+      "source": "Dosya Haber",
+      "date": "2026/12/02",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DVEtWaFR5aXlYX3Rxai16aVJHdTgwV1ZlQnV2dThVcThId2dWWXVMMGhwX25SNFQySlYxMVJuczFyblpaWlQwR1habDNGR2JIZE5oRkstQ2JHc1lLUHhUZlBNRk5ENUp2SGhtUHlyMXY?oc=5",
+      "summary": "Dosya Haber发布了与“TikTok Shop在美推付费会员，正面切入传统电商腹地”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-05-3",
       "sector": "电商",
       "title": "试水付费会员，TikTok Shop走向传统电商腹地",
       "source": "潮起网",
@@ -31,62 +54,40 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-04-2",
-      "sector": "电商",
-      "title": "大主播退潮后，直播电商跑出两种活法：矩阵直播间与自营品牌",
-      "source": "36氪",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qZjl4V0pxUTRNeElxX3JaYVpuY0Y2REctVVdUcjBDU0h6QkMwb01zNWQtYkhFbjUzeG1OU2tCbTlUSGo1ejR2bEh4ZFJ4TTVR?oc=5",
-      "summary": "36氪发布了与“大主播退潮后，直播电商跑出两种活法：矩阵直播间与自营品牌”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-04-3",
-      "sector": "电商",
-      "title": "直播电商无法取代货架电商，AI电商也不能-36氪",
-      "source": "www.36kr.com",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1USkZ0UmRVWldTdG0yVzlkcTA0eFVCMUU2QmRrZ3c5a2xORkE3M0FQNXRBRDhOQ3I2bnMwb3BQa1dJdmNwMFhLa1JmZ3hoUnc?oc=5",
-      "summary": "www.36kr.com发布了与“直播电商无法取代货架电商，AI电商也不能-36氪”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-04-4",
+      "id": "rss-2026-12-05-4",
       "sector": "运动服饰",
-      "title": "得物亮相2026上海体博会：户外品牌营收复合年增长82%，近三成翻倍增长",
+      "title": "得物亮相2026上海体博会：户外品牌营收复合年增长82%",
       "source": "Sohu",
       "date": "2026/12/04",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2pMejlTQ2VnSHNhZ3U1a2owWFIyUGYtTFNrQ05xVWxERjJKZkpSaXRTdjZIX1dNUjhWZDJOLUJSbGI3T05oTHhVUVJsWkZPQjM5Q3JIWU9qYTcwR3dWQ3ZNa2E3V09zXzVXOXhnektzSHZxeDJVRGdSOWQtQTN6MWp1OFctOE81?oc=5",
-      "summary": "Sohu发布了与“得物亮相2026上海体博会：户外品牌营收复合年增长82%，近三成翻倍增长”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2xuN2tpbmVCZkZUbjNKQzF6TktScE1HeXhaNmdUOFhzZ2JwOElaalRGZlc3RDBLRHpuUU9qbHQyV3U0cHVPXzdaT0RwQ2w3ZTZ6SkdFX3lBbXo5Zm1CQS1mZFFsYWRPekpxb3FLM2lUQ21FUkZqMEs2RkRuNG9TeHF4QzlMUDh3YmIzaQ?oc=5",
+      "summary": "Sohu发布了与“得物亮相2026上海体博会：户外品牌营收复合年增长82%”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-04-5",
+      "id": "rss-2026-12-05-5",
       "sector": "运动服饰",
-      "title": "户外时尚风向标——2026户外运动时尚发布秀打破“山野”与“城市”边界",
-      "source": "中国纺织报",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tUHNCc1RBalFJQW9wbDllQUNCTUhvb19PbjBQTDRDTEFRVDhHYTc5Tno2YUNjdV9zZWkyWUh4a0FjWVJNUmoxOU5EYmw3eFRtNVJFaURYajgwdkt2elVscTgxZWU4eXNfc3ZHTw?oc=5",
-      "summary": "中国纺织报发布了与“户外时尚风向标——2026户外运动时尚发布秀打破“山野”与“城市”边界”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "ULT-TRN Women's Textile Outdoor Sneaker ULT-TRN 女士户外运动鞋$115.19 超值好货| 加拿大省钱快报",
+      "source": "dealmoon.ca",
+      "date": "2026/12/04",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VJYnhkRDV2TmhwMng1WTVIcW1XQnd4TVNlNzBpUlI5UzRWVEhESTU4T0xCWmt0VW56OWRFakh0clRjbjVSR1NsQXhlb1c4X3RpcmFTU184QXZGVTh4Ql9UMUtQM2lOeU1xMjQ4RHM5TG4wNXJVUXpnb3Rjb1RpdVBtWkxpVThjcmpn?oc=5",
+      "summary": "dealmoon.ca发布了与“ULT-TRN Women's Textile Outdoor Sneaker ULT-TRN 女士户外运动鞋$115.19 超值好货| 加拿大省钱快报”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
-      "importance": "中"
+      "importance": "高"
     },
     {
-      "id": "rss-2026-12-04-6",
+      "id": "rss-2026-12-05-6",
       "sector": "运动服饰",
-      "title": "波司登74岁创始人盯上法国百年品牌，羽绒服巨头入局户外？",
+      "title": "挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报",
       "source": "Sohu",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDcxM2E2RFo4bVlsVzJZLTI0QlpHZkl2bGdyYnFNYW4ydFNDMnRJVjM3UDJYWkd6TlpaWTFLU2RjT1BkcDJsdGl2MDJrV19HWFAxRjJOZWNSLTRFdm0yRFEyZXhfS3BFOHkzeGU3TVNMT0UxRERzbHZyOWw1X3B3UkRzWHE4Xzc1cE9POFJYRVRxaXJmOThmZUNSWE5PR0Z4?oc=5",
-      "summary": "Sohu发布了与“波司登74岁创始人盯上法国百年品牌，羽绒服巨头入局户外？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "date": "2026/12/04",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVo5a1h4aTR0djVxQ0E0SzduNnI4TXFySC1KS0V3U3VPNmlDams5WDhIdnk1b1BJRzZiTTNQa3NFb002RG5lOTdUQkNyOEpLa3kwTDZYRXF2MXBIbzZXc3lZVXRkRWJ0NDFKcnFhNGxidUUwY3dPSDhJV3RnNjRQVTFXbHpVWkhN?oc=5",
+      "summary": "Sohu发布了与“挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-04-7",
+      "id": "rss-2026-12-05-7",
       "sector": "品牌出海",
       "title": "平台红利见顶，独立站崛起，DTC品牌如何重构全球增长引擎？｜超级会氪厅活动回顾",
       "source": "36氪",
@@ -97,24 +98,24 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-04-8",
+      "id": "rss-2026-12-05-8",
       "sector": "品牌出海",
-      "title": "Nativex 与 BrandPal 达成战略合作，携手助力全球品牌在美国市场落地与增长",
-      "source": "中华网",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XM0l5RFhWZU9xWVdCVF9MZGMyUXkxaTJmeDNoU1YxeVJKaGx4eVJzbkR0MnpJNXFhcVhRc0gzOTlXa2kxVGtlZm1YVk1qNU5wWUdKQ0pUVDNFeHlzeDYyQ3ZQQnJJbWtOaXFWOVhn?oc=5",
-      "summary": "中华网发布了与“Nativex 与 BrandPal 达成战略合作，携手助力全球品牌在美国市场落地与增长”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "深圳龙岗税局专场宣讲：跨境电商这6个问题要重点注意",
+      "source": "雨果跨境",
+      "date": "2026/12/04",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GVEpqek5pR1NkRjdybGFNVVo3OXMxcXdqRHlfdUhzY3ZobHN5ejhnXzZHR3g2NEJnMXlQZm1iOTRzV0JldjVnRWxDbEFkbDA?oc=5",
+      "summary": "雨果跨境发布了与“深圳龙岗税局专场宣讲：跨境电商这6个问题要重点注意”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "中"
+      "importance": "高"
     },
     {
-      "id": "rss-2026-12-04-9",
+      "id": "rss-2026-12-05-9",
       "sector": "品牌出海",
-      "title": "2026 网站设计公司盘点：高端定制区域服务模板建站与外贸出海全覆盖",
-      "source": "手机新浪网",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ORG1PRy1xdHAzVklieG1BZ19KT3NfMzRwOFdYa1RIdFhwQnB6VGpsbHBlTzRJSkM2TGZfMi1ZZG5zYnluTDNwQXN5a3Zma1RRNVFwblpsNU1mbnJjanJVSmh4RFJLNUtmZGhSVVF4LUZmeEo1ZjlGSTlqM1NvZw?oc=5",
-      "summary": "手机新浪网发布了与“2026 网站设计公司盘点：高端定制区域服务模板建站与外贸出海全覆盖”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "Shopify黑五爆发，五天赚走1205亿，为何卖家在陪跑？",
+      "source": "全球定制网",
+      "date": "2026/12/05",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GUVdfaG1XeUpRZTRpVFBZanhPNllkNjlLU18tdXNTX2RjZVRBV0tFV21oYUNsUHRXZTRkWVhxTlVlMTIxRk10blJkX2V5dw?oc=5",
+      "summary": "全球定制网发布了与“Shopify黑五爆发，五天赚走1205亿，为何卖家在陪跑？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "中"
     }
