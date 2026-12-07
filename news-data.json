@@ -1,19 +1,18 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T07:26:16.144Z",
-  "date": "2026/12/06",
+  "generatedAt": "2026-12-07T08:00:07.875Z",
+  "date": "2026/12/07",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
-  "summary": "今日自动收录6条行业动态，分布为电商3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
+  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现5次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
-    "今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。",
-    "今日高频主题为“新品与品牌营销”，在已收录标题中出现3次。",
-    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现3次。",
+    "今日高频主题为“渠道与电商平台”，在已收录标题中出现5次。",
+    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现4次。",
+    "今日高频主题为“广告、数据与归因”，在已收录标题中出现3次。",
     "电商今日收录3条，是本次更新中动态最集中的赛道。",
     "本次内容来自公开 RSS 聚合，重要决策前应打开原文核对完整背景、数据口径与发布日期。"
   ],
   "recommendedActions": [
-    "优先阅读财报或业绩类新闻，记录增长来源、渠道变化与管理层措辞，训练商业分析能力。",
     "从“高”重要度内容中选1条，记录其对品牌、渠道、内容或转化的影响，积累面试可用行业观点。",
     "打开与你目标公司或平台相关的原文，提炼“发生了什么—为什么重要—我会怎么做”三段式笔记。",
     "将今日新闻标题和链接复制到 ChatGPT，要求结合你的 Brand、E-commerce、Digital Marketing 与 Overseas Marketing 求职方向做深度小结。",
@@ -21,51 +20,95 @@
   ],
   "items": [
     {
-      "id": "rss-2026-12-06-1",
+      "id": "rss-2026-12-07-1",
       "sector": "电商",
-      "title": "TikTok Shop在美推付费会员，正面切入传统电商腹地",
-      "source": "Dosya Haber",
-      "date": "2026/12/02",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DVEtWaFR5aXlYX3Rxai16aVJHdTgwV1ZlQnV2dThVcThId2dWWXVMMGhwX25SNFQySlYxMVJuczFyblpaWlQwR1habDNGR2JIZE5oRkstQ2JHc1lLUHhUZlBNRk5ENUp2SGhtUHlyMXY?oc=5",
-      "summary": "Dosya Haber发布了与“TikTok Shop在美推付费会员，正面切入传统电商腹地”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "入园即入链 出海有支撑 —— 福州（仓山）跨境电商产业园正式开园",
+      "source": "东南网",
+      "date": "2026/12/07",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuTkR1VUhYM1hnbnI5WW9KazZyeDJPVkNQaGZqTnVwU1pDRDg0U1M1OUJjNGRkdmdIUlp5TUJjUm1GRVJJMk90bDFIbEV2eXRpYmlzQU94OGM0S2JaejZzVA?oc=5",
+      "summary": "东南网发布了与“入园即入链 出海有支撑 —— 福州（仓山）跨境电商产业园正式开园”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-06-2",
+      "id": "rss-2026-12-07-2",
       "sector": "电商",
-      "title": "依托平台资源打通产业带供需链条 2026头部电商平台（机构）山东行青岛专场对接会成功举行",
-      "source": "ThePaper.cn",
-      "date": "2026/12/04",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBObWtFUTk1Z0ltemdMcGhZZHpPak9DMkdMcUxaMW1vM3l1UlU2dW1FUEQyX2NIYWc0bzV6YVV3WGU1czJmOF9qaWtCaHMzRzB1b0ZYV0NOdF9mSG9nNHZIWQ?oc=5",
-      "summary": "ThePaper.cn发布了与“依托平台资源打通产业带供需链条 2026头部电商平台（机构）山东行青岛专场对接会成功举行”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "闲鱼 转转 得物等二手电商平台交易数据接入个税APP 卖闲置真要交税了吗？",
+      "source": "手机网易网",
+      "date": "2026/12/06",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mNHR6ZE50VDdKZ0prNnVTbjVhSFh2amhGVHFMYlhqLUhTLXBXSjRfSHJVRFVoMEo5X1ZPYXJRaFRxcVowS3J1dkV1ZlBOVG9VLXJJSWZiZDE4OGp5U1pBUUJR?oc=5",
+      "summary": "手机网易网发布了与“闲鱼 转转 得物等二手电商平台交易数据接入个税APP 卖闲置真要交税了吗？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-06-3",
+      "id": "rss-2026-12-07-3",
       "sector": "电商",
-      "title": "消费品牌2026电商十大趋势洞察：生存、利润、话语权、新场景、AI",
-      "source": "新浪财经",
-      "date": "2026/12/04",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XQUc5VDNjNlNPSEJZOWY3U2NGVS0ySkRIeUVKaF9UMnVMM2xyWmk1REhHX3NXQXNSNVBuMnZKLURTWTNScklwdjlHSjF5ZWhpU1IybGhDS3VqZHBSY0h4cDF2QXlCZ19fZTV6OVM5UFZOTjNKaEYxTDNXcTdJNGM?oc=5",
-      "summary": "新浪财经发布了与“消费品牌2026电商十大趋势洞察：生存、利润、话语权、新场景、AI”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "从田间到云端 越南农产品借力电商开拓市场",
+      "source": "e南洋",
+      "date": "2026/12/06",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KMGdGbl9EY0JjaWlpRHd0cndPZ1Vnb2V2aWsxVmlqV0JJSWRoTllLcUtPMUxEZUZEZlpfdXNIWUxXVnMzTVNuWXNncVFtYlU3OFp5ZjlELU83YTZtSWgtWUFRRQ?oc=5",
+      "summary": "e南洋发布了与“从田间到云端 越南农产品借力电商开拓市场”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "中"
+    },
+    {
+      "id": "rss-2026-12-07-4",
+      "sector": "运动服饰",
+      "title": "港股IPO早播报：户外服饰品牌坦博尔开启招股",
+      "source": "财联社",
+      "date": "2026/12/07",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kMVgzSDNmTEYyaklnQUd5bGNVdExYMFZubkVmRDQ4VENtc2FkZlc3QjZVWERDUGR6WER6RFJ5ZUhpQzhHY0pQOQ?oc=5",
+      "summary": "财联社发布了与“港股IPO早播报：户外服饰品牌坦博尔开启招股”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-06-4",
+      "id": "rss-2026-12-07-5",
+      "sector": "运动服饰",
+      "title": "ULT-TRN Women's Textile Outdoor Sneaker ULT-TRN 女士户外运动鞋$115.19 超值好货| 加拿大省钱快报",
+      "source": "www.dealmoon.ca",
+      "date": "2026/12/06",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VJYnhkRDV2TmhwMng1WTVIcW1XQnd4TVNlNzBpUlI5UzRWVEhESTU4T0xCWmt0VW56OWRFakh0clRjbjVSR1NsQXhlb1c4X3RpcmFTU184QXZGVTh4Ql9UMUtQM2lOeU1xMjQ4RHM5TG4wNXJVUXpnb3Rjb1RpdVBtWkxpVThjcmpn?oc=5",
+      "summary": "www.dealmoon.ca发布了与“ULT-TRN Women's Textile Outdoor Sneaker ULT-TRN 女士户外运动鞋$115.19 超值好货| 加拿大省钱快报”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-07-6",
+      "sector": "运动服饰",
+      "title": "BIOM C2-TRAIL Gore-Tex Outdoor Sneaker Grey BIOM C2-TRAIL 户外运动鞋灰色335.00 超值好货| 加拿大省钱快报",
+      "source": "www.dealmoon.ca",
+      "date": "2026/12/06",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVBPbl9fSnU2OFBQWHRTTURBVzJRWkRwTDJMTGNsUFpKb1FXcTg3UHJxM2p1X2pNYUE3NFdveW9DUnVTc0xRV25SS0VkTlpOMDZTWjh5d1RQN05Pd1hNYk1KYzluTUp6NEJpemhnc2lOTkZQYXpmdXp4WTlSbkxSdUhwYWpyT3RvRkpVcm5BX3hGUQ?oc=5",
+      "summary": "www.dealmoon.ca发布了与“BIOM C2-TRAIL Gore-Tex Outdoor Sneaker Grey BIOM C2-TRAIL 户外运动鞋灰色335.00 超值好货| 加拿大省钱快报”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-07-7",
+      "sector": "品牌出海",
+      "title": "2026 最新 TikTok 欧盟 9 国机构入驻指南 入驻条件材料流程全解",
+      "source": "全球定制网",
+      "date": "2026/12/07",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3ZkVxVk9KMUtHWmZ3T0tDLUZ0c2x4RG9lZkthLTltX1BtR01sYkdjNGNsMGVCeUl6VnBObk93X2dveG9saXZfNFJXTUFYUQ?oc=5",
+      "summary": "全球定制网发布了与“2026 最新 TikTok 欧盟 9 国机构入驻指南 入驻条件材料流程全解”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "中"
+    },
+    {
+      "id": "rss-2026-12-07-8",
       "sector": "品牌出海",
       "title": "平台红利见顶，独立站崛起，DTC品牌如何重构全球增长引擎？｜超级会氪厅活动回顾",
-      "source": "36氪",
+      "source": "36Kr",
       "date": "2026/12/03",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10SzZuVVNTeVJRTnZyT0o2Q19lXzRXbExSZ3pkaXlJdjNERlo5NkRVUzRyWjhPSEpZbXcyTF9BYXBWQ3F5WDFNQzZIQW43XzA?oc=5",
-      "summary": "36氪发布了与“平台红利见顶，独立站崛起，DTC品牌如何重构全球增长引擎？｜超级会氪厅活动回顾”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xLTJKVzdMYUdRNE5hak5lWjcyS0hTMnNjZ1ZmVFREbm50ZVJLTDdwd0Y4c2tfcEdWUXo4cmtZbFpNMk9Ta3RLRk5uZVQ1UQ?oc=5",
+      "summary": "36Kr发布了与“平台红利见顶，独立站崛起，DTC品牌如何重构全球增长引擎？｜超级会氪厅活动回顾”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
+      "importance": "中"
     },
     {
-      "id": "rss-2026-12-06-5",
+      "id": "rss-2026-12-07-9",
       "sector": "品牌出海",
       "title": "Shopify黑五爆发，五天赚走1205亿，为何卖家在陪跑？",
       "source": "全球定制网",
@@ -74,25 +117,11 @@
       "summary": "全球定制网发布了与“Shopify黑五爆发，五天赚走1205亿，为何卖家在陪跑？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "中"
-    },
-    {
-      "id": "rss-2026-12-06-6",
-      "sector": "品牌出海",
-      "title": "沃尔玛新品冷启动：评论同步计划的合规边界、三条红线与实操准则",
-      "source": "雨果跨境",
-      "date": "2026/12/04",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52bVJGamxHLWFuQ1A3dW5Ca2dES284VUZYMC1IeTdELXFINGU3ZlFNVUU0OFp6d2YyS3lUZnFUY1NYNFlPNVFVOE9XZk15Zlk?oc=5",
-      "summary": "雨果跨境发布了与“沃尔玛新品冷启动：评论同步计划的合规边界、三条红线与实操准则”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "中"
     }
   ],
   "meta": {
     "engine": "Google News RSS + keyword scoring",
-    "warningCount": 2,
-    "warnings": [
-      "个护美妆快消｜美妆 化妆品 个护 日化 FMCG：HTTP 429",
-      "运动服饰｜运动服饰 运动鞋 户外品牌：HTTP 429"
-    ]
+    "warningCount": 0,
+    "warnings": []
   }
 }
