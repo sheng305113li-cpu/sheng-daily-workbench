@@ -1,19 +1,18 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T13:21:33.967Z",
-  "date": "2026/12/13",
+  "generatedAt": "2026-12-14T13:57:26.415Z",
+  "date": "2026/12/14",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
-  "summary": "今日自动收录6条行业动态，分布为运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
+  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
     "今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。",
-    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现2次。",
-    "今日高频主题为“财报与增长”，在已收录标题中出现1次。",
-    "运动服饰今日收录3条，是本次更新中动态最集中的赛道。",
+    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现3次。",
+    "今日高频主题为“广告、数据与归因”，在已收录标题中出现3次。",
+    "电商今日收录3条，是本次更新中动态最集中的赛道。",
     "本次内容来自公开 RSS 聚合，重要决策前应打开原文核对完整背景、数据口径与发布日期。"
   ],
   "recommendedActions": [
-    "优先阅读财报或业绩类新闻，记录增长来源、渠道变化与管理层措辞，训练商业分析能力。",
     "从“高”重要度内容中选1条，记录其对品牌、渠道、内容或转化的影响，积累面试可用行业观点。",
     "打开与你目标公司或平台相关的原文，提炼“发生了什么—为什么重要—我会怎么做”三段式笔记。",
     "将今日新闻标题和链接复制到 ChatGPT，要求结合你的 Brand、E-commerce、Digital Marketing 与 Overseas Marketing 求职方向做深度小结。",
@@ -21,40 +20,84 @@
   ],
   "items": [
     {
-      "id": "rss-2026-12-13-1",
+      "id": "rss-2026-12-14-1",
+      "sector": "电商",
+      "title": "京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判",
+      "source": "Sohu",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlN1YTlCZ2l2SkdSUkwyUFB4eFpBdHVreWlXbU8xNVVsRFI0azQya3ZHa1VCWF8wZmM3SC1kRVpYQmJmNmhROEJydVEzc19vb0hqUGZwcXVXUzVyZHNFZUt1TGdOMnVGNmh5TTJPTDFWcEpRdm1UODU5U2FxTlVnd2Rab1N2ZURz?oc=5",
+      "summary": "Sohu发布了与“京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-14-2",
+      "sector": "电商",
+      "title": "2035年长效眼影盘市场展望：高端需求与电商驱动增长 - 新闻和统计",
+      "source": "IndexBox",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNGxyTklkbzFXNVpoRXJpTVNDMDM3R0VEME85VEktTVVsSG1ZM09ZbXZBczJhNWlTVDlCdW0zeXotNnc3cnVjZVVkclN3elVzaTNaNWJNTUN5SmVuYnJudE41RE1rNVhKTmFjY3hDY2o2bml3UnJmS01vdEl5dWVfWThJSDE3WmdPb2stX19zdWFVSDBSbnVjWGZfY3pBV0JoM0dPOUhvZlpfMnhRSjBqTU4xNFZhaHdkMDhsNVk3dm95cmVnU2RFVWhDRTVmX1dtU1NZa2Vn?oc=5",
+      "summary": "IndexBox发布了与“2035年长效眼影盘市场展望：高端需求与电商驱动增长 - 新闻和统计”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-14-3",
+      "sector": "电商",
+      "title": "机器人穿汉服起舞， “AI+电商”在曹县碰撞出什么火花？",
+      "source": "ThePaper.cn",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MTFESmFiWERTTkxPbWNpZy1zaUVXa21OY0VxdU1QQ19kU093OXoxS0NpMkE2V014bFIzN0RIMFBfd19PVnlta2I3My1LcV8tUHA0dVNPMzlwcnZlTEczYw?oc=5",
+      "summary": "ThePaper.cn发布了与“机器人穿汉服起舞， “AI+电商”在曹县碰撞出什么火花？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-14-4",
       "sector": "运动服饰",
-      "title": "临时买雪地靴，哪个平台的品牌店更多？淘宝闪购汇集多个运动鞋服门店",
-      "source": "手机新浪网",
+      "title": "时尚购物｜HOKA/AIGLE机能导向 时尚鞋服 穿梭城市大自然",
+      "source": "星島頭條",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQeVdRWC15VlYxbUNFOHlmSW43ZnVsRk1qVm1fOV9aN01qd1d5UEhnem9MMUl4QlIyWm5xVTdFeGhGYUthTloxTVhqTW5BcmlXVEF5bHVYcnEzeGtfVjBteWpBcENyR3NTNnpuOTFuRWJ2YWNCWTdiQi1CV3ZVWFhkeGVYZ0lCY3FzZlNyVnBLSmNnTFZLZE9hR1J4YktGcnd3aDMtSDdvandTVUJPc0ZKeGxDN1hlNy1VSk5QcjZELVVvMFMxNl9qVWNSU2ZoMXJLRVpybi04bDRaZm42OGYtMk95d3gzUUpPM1NKMjBHUEhVUXdudVhiWWwyRGgwa2UzM3g2aG5RVm5uaHE5YnBvZlVjMUtIb1MxWkxfeGVnd19KdGdNc0dxRnhfWGdfbU9BVDZ1WmdpeUlKZGJibF9BRXQ4U3RUNWZsQU4yUlZ6cw?oc=5",
+      "summary": "星島頭條发布了与“时尚购物｜HOKA/AIGLE机能导向 时尚鞋服 穿梭城市大自然”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
+      "importance": "中"
+    },
+    {
+      "id": "rss-2026-12-14-5",
+      "sector": "运动服饰",
+      "title": "知名户外品牌火柴棍羽绒服充绒量不足被消协点名，天猫下架",
+      "source": "QQ News",
       "date": "2026/12/12",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFFLRjNENW5QSUhrZUtyMHEzOVg4MjBuMl9jNk5IdkdiRnZTamxtRXYzWUs5OFlsUjdpendYQnpPeDV3NUZOamg4V2x2LVhHWDZLZk1fcG9sNkhZZEhnTVJTekdxVG1SYk1ua0Z0WDUzd2ZpdG1HX2M1d21LdzhyelFVUllmRk8zMHUyVDQ4ZUZwVEl2?oc=5",
-      "summary": "手机新浪网发布了与“临时买雪地靴，哪个平台的品牌店更多？淘宝闪购汇集多个运动鞋服门店”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53dVo4WjFGYVRuM3BfeTMxRGZxLVk0QkNrZjB4UlF6S3ptQzl5dmROUnBXQndWbzBQbm8zTFhDNHdyazdQWGtXS0lzSklvTVdmTkhHLUtn?oc=5",
+      "summary": "QQ News发布了与“知名户外品牌火柴棍羽绒服充绒量不足被消协点名，天猫下架”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-13-2",
+      "id": "rss-2026-12-14-6",
       "sector": "运动服饰",
-      "title": "临时买羽绒马甲，哪个平台货更全？淘宝闪购运动服饰供给盘点|日常穿搭|外套|门店|商品|消费者",
-      "source": "手机新浪网",
-      "date": "2026/12/12",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRng3bnJUbVBvbjZjWlQxWF9DYmg2NS1LWG9idlZBYjBvSUtPM0U2czJVc0FqRVJUcE9DWWVxRndfTzZzcmxIZ3pJeVBtRU5ldl9paXlKLWd1b0JncnNwMS1JbXRfSERLd2g0Q2Z5T2tRdWx0OGRyYnNzOHhaZUotenZmVUdRaFBza2U0SWd6dEhVX01U?oc=5",
-      "summary": "手机新浪网发布了与“临时买羽绒马甲，哪个平台货更全？淘宝闪购运动服饰供给盘点|日常穿搭|外套|门店|商品|消费者”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "莆田服装官网app! 十个渠道入口首曝?",
+      "source": "微博",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2lBalRfNnBqSlVCaHdZTFhxOVlLLTRsTENHM1drUjAtUzdodE5jYktLWUhCLUNjcUxZdU9SRDBoY2tENmVFZWxieDQzOWxjaVQ5MG5FUEJUVkdBbDYzQWkyS3A1clR2M25CRGtBcFA1N2V3RDFMbldSR1cwcHZhZHBWYXhlOEJDVHZyWTdobWlFcjVSOFhMY2VNZFVHd2hC?oc=5",
+      "summary": "微博发布了与“莆田服装官网app! 十个渠道入口首曝?”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-13-3",
-      "sector": "运动服饰",
-      "title": "穷人版的耐克ACG，快把万象系的商场占满了_公司新闻_财经",
-      "source": "证券之星",
-      "date": "2026/12/11",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jeXNaTWZQamwySUxQaFRzSjZyV0xDVktCa0I2OFU3YUp6NlhTRldpNDRUUkFlLXEwZGQ0S19YMGRJTDdZR1NnbUpPYzhVT3VYbEtyX2VvOE5qLUx1N1B0dg?oc=5",
-      "summary": "证券之星发布了与“穷人版的耐克ACG，快把万象系的商场占满了_公司新闻_财经”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
-      "importance": "中"
+      "id": "rss-2026-12-14-7",
+      "sector": "品牌出海",
+      "title": "中国珍珠如何做跨境出海？RIKITEA 在亚马逊打了个样",
+      "source": "雨果跨境",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJLVF0eGtkbTNUZHc4R1RzNWFCY2h0bXg3eXNCcGhURTdVakFQTzNXOUFPQUlfMWUwV1JsanRmYVppY1dhX1YzcF9BRXY?oc=5",
+      "summary": "雨果跨境发布了与“中国珍珠如何做跨境出海？RIKITEA 在亚马逊打了个样”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "高"
     },
     {
-      "id": "rss-2026-12-13-4",
+      "id": "rss-2026-12-14-8",
       "sector": "品牌出海",
       "title": "范冰冰出海卖面膜，AI成了爆单“助攻”",
       "source": "雨果跨境",
@@ -62,36 +105,23 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmRTkyb0pxR1EwM2ttYzFYTkdsLWt0N0hfTzNpaThkRUVRbUxBQUNKSWxkeVgtbmJZemtZVGotYnR6STU0c2E3OHE0ZUI?oc=5",
       "summary": "雨果跨境发布了与“范冰冰出海卖面膜，AI成了爆单“助攻””相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-13-5",
-      "sector": "品牌出海",
-      "title": "义乌 站在了跨境电商直播拍卖的潮头",
-      "source": "亿邦动力",
-      "date": "2026/12/11",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PRUJ1SjdIbk5xSmtqVlJQRTlPXzlvbm80WWs0Ulpnb051UXNqNjdaTm03SUZjTkxPUzlwMlhET2gtYklsSFZlcEFxY3RHY1VuNWlmNnFB?oc=5",
-      "summary": "亿邦动力发布了与“义乌 站在了跨境电商直播拍卖的潮头”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-13-6",
+      "id": "rss-2026-12-14-9",
       "sector": "品牌出海",
-      "title": "爆！这个礼服独立站营收翻十倍",
-      "source": "雨果跨境",
-      "date": "2026/12/10",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nMnRHcDdPRkRwSEhuTkRuX2p0VnhPOENsY0JvQ3ZmakprY1RuWU5MZU9GcWJ2UnZJUG1ScVRPSXMwTm1kLXVvcWZXRUdZTlk?oc=5",
-      "summary": "雨果跨境发布了与“爆！这个礼服独立站营收翻十倍”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "库犸连续两年登榜福布斯，2026年再获双项品牌荣誉",
+      "source": "品玩",
+      "date": "2026/12/14",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yMzl5TGU1LXBQZXhib2Z6akl1R0MzdjhPenhvMHVjeGtEWXhGMF9JSXk4aXdjeURvekx0REY3ZzdWOFhMR0RCMw?oc=5",
+      "summary": "品玩发布了与“库犸连续两年登榜福布斯，2026年再获双项品牌荣誉”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "中"
     }
   ],
   "meta": {
     "engine": "Google News RSS + keyword scoring",
-    "warningCount": 1,
-    "warnings": [
-      "电商｜电商 平台 零售媒体 直播电商：HTTP 429"
-    ]
+    "warningCount": 0,
+    "warnings": []
   }
 }
