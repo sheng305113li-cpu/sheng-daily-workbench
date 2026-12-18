@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T05:46:15.788Z",
-  "date": "2026/12/17",
+  "generatedAt": "2026-12-18T05:15:01.482Z",
+  "date": "2026/12/18",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
   "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“品牌出海与本地化”，在已收录标题中出现8次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
     "今日高频主题为“品牌出海与本地化”，在已收录标题中出现8次。",
     "今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。",
-    "今日高频主题为“新品与品牌营销”，在已收录标题中出现2次。",
+    "今日高频主题为“广告、数据与归因”，在已收录标题中出现4次。",
     "电商今日收录3条，是本次更新中动态最集中的赛道。",
     "本次内容来自公开 RSS 聚合，重要决策前应打开原文核对完整背景、数据口径与发布日期。"
   ],
@@ -20,40 +20,40 @@
   ],
   "items": [
     {
-      "id": "rss-2026-12-17-1",
+      "id": "rss-2026-12-18-1",
       "sector": "电商",
-      "title": "京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判",
-      "source": "Sohu",
-      "date": "2026/12/14",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kMVB1UHp3Z1RLa3lZaEpsWWY5LURMeHpOSjk4aGQtUEN2S1lzMnhteHFzcUdyNnU1dmZMUUdhNEhyb2pKTUUydzI1V1A4Sll4TC1n?oc=5",
-      "summary": "Sohu发布了与“京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "TikTok Shop美区黑五再创新高！内容电商vs传统电商，卖家该如何抉择？",
+      "source": "全球定制网",
+      "date": "2026/12/18",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SWmFiaENTb2I5QWltYkpUOWFwQldHdjZiV25PeFRtdHgwVFJlN3NkdGhpUWFjblZ6R3ZJTVVGSzVEZnROTHFyRDJVMXlmUQ?oc=5",
+      "summary": "全球定制网发布了与“TikTok Shop美区黑五再创新高！内容电商vs传统电商，卖家该如何抉择？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-17-2",
+      "id": "rss-2026-12-18-2",
       "sector": "电商",
-      "title": "24个市场还不够，TikTok Shop继续向全球扩张",
-      "source": "白鲸出海",
-      "date": "2026/12/16",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2c3JRTUVvQ21OUm9OOE1UZG5ySGN1M19CTTdLLWN2Tk8xZm13WTRNanpfQkhKSXl4NzliZVlwQnlyQzJfRi1xaURBa1o?oc=5",
-      "summary": "白鲸出海发布了与“24个市场还不够，TikTok Shop继续向全球扩张”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "上海：研究制定直播电商领域AI应用指引，探索数字人带货消费新场景",
+      "source": "大河财立方",
+      "date": "2026/12/17",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43UXlqdTZNeF9uc0wxTExUSjdoZzkwTndJekdsQm1BSHdRaVdQWFQzUHJ1MzA2MjZvQnNCT0pVQ0JYQVVURUstXzRLUWRfQQ?oc=5",
+      "summary": "大河财立方发布了与“上海：研究制定直播电商领域AI应用指引，探索数字人带货消费新场景”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-17-3",
+      "id": "rss-2026-12-18-3",
       "sector": "电商",
-      "title": "将高地产品引入电商平台。",
-      "source": "Vietnam.vn",
-      "date": "2026/12/15",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlVnN0VReXJ5Nm80MnJfMklVWDZudFlJdWFLMTQyQWJ1NkRONW9NS3Z2Z1BISy1UdnZ6elVqSndYZXBxMEIwY2gtRG5kQThwMWdrcDRsYU56YkdidHdKOHM2bURVX2FMcEZfdy1TRUVFT3djWE5vSnRSeEhYZmd3cVNzYw?oc=5",
-      "summary": "Vietnam.vn发布了与“将高地产品引入电商平台。”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "阿里视频AI爆火，大赚300亿",
+      "source": "电商派",
+      "date": "2026/12/18",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CbDNCeWQzV1F5U1VpcU5faTlFdF81cm0tN2toQzktczZmUkstSWNLczFoT2hHd19LZ2duZjFfVzM5b0V0TU9teXZRaWFLLU94emFhOFpCS3hOYUg1eFJFOA?oc=5",
+      "summary": "电商派发布了与“阿里视频AI爆火，大赚300亿”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-17-4",
+      "id": "rss-2026-12-18-4",
       "sector": "运动服饰",
       "title": "新年 新动静 | On昂跑发布 2027 羊年限定系列",
       "source": "TOM体育",
@@ -64,29 +64,40 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-17-5",
+      "id": "rss-2026-12-18-5",
       "sector": "运动服饰",
-      "title": "不靠中产闷声卖到21亿，坦博尔怎么就成了“冰雪户外第一股”",
-      "source": "ThePaper.cn",
-      "date": "2026/12/16",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUTWZQdXAzZTVOamFzZTJiNS1SeVJ0UWtOWTZrT0I0U3RZVFVyMDJnLVBaa3l1YV9LdHdRRThJd1FoTWZGNktNN0RjVVBsWGtYOWwwNFlYeTFNVGlyWVkzdg?oc=5",
-      "summary": "ThePaper.cn发布了与“不靠中产闷声卖到21亿，坦博尔怎么就成了“冰雪户外第一股””相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "福建总览｜八闽洞鉴｜亚马逊全球开店跨境峰会在厦门举行：《小厂出海，不必等长大以后》",
+      "source": "潮新闻客户端",
+      "date": "2026/12/18",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QQk4tLTB6eHpRN1NyaTFBd09UTzdYbTZ3dWcyOUx0QjRvck5fbVRaSW52NnRYdHVMaEVfRzM2aGNnbHM0aXVFdng4ZDF6b2ZlclNSOU9aenl1a0tNMWlDcHFrZHk1TUJLMmN2MXpEbGJ0QzQ?oc=5",
+      "summary": "潮新闻客户端发布了与“福建总览｜八闽洞鉴｜亚马逊全球开店跨境峰会在厦门举行：《小厂出海，不必等长大以后》”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-17-6",
+      "id": "rss-2026-12-18-6",
       "sector": "运动服饰",
-      "title": "T500 Men's Sneakers T500 男子运动鞋 144.99 超值好货 | 加拿大省钱快报",
-      "source": "dealmoon.ca",
-      "date": "2026/12/16",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TUUhpdkp6bWlzcWQ5Qmk4RjJzbkRTUGpDRTJWNDlFRDVibS1QcjBNNEF1Qy1SUWFSeGpmMkZYZTdLZjBkUmZhMU1ZLW12Zy1STmlhelM2anduM1pkNEt3VzFremlURGIyMkRyam0ybEh3Q2xEUG5uVU9R?oc=5",
-      "summary": "dealmoon.ca发布了与“T500 Men's Sneakers T500 男子运动鞋 144.99 超值好货 | 加拿大省钱快报”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "不做幼态童装 CHOPIYOPI打造儿童户外服饰新想象 创新早期项目",
+      "source": "36Kr",
+      "date": "2026/12/17",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iZGFnV1I5VlFOMGhndno5VjdyejRfUzBhSklrT0xXa1BjbUtKRnljblIzVHk3NHlmSWVfNTZMbDhzLWFTZHdvblJMV0Z4dmVIdmVr?oc=5",
+      "summary": "36Kr发布了与“不做幼态童装 CHOPIYOPI打造儿童户外服饰新想象 创新早期项目”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-17-7",
+      "id": "rss-2026-12-18-7",
+      "sector": "品牌出海",
+      "title": "TikTok Shop巴西站美妆增151% 直播GMV增161倍",
+      "source": "全球定制网",
+      "date": "2026/12/18",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKc0JwZlp2b0FjTDBpOXRGU2xuQWhidzExdzEyRlRJVEwtcW1XYmVQNUc2YXRtdTBhOWFDVERVRGJxbGF1bWhwbDZXaFBxMU0?oc=5",
+      "summary": "全球定制网发布了与“TikTok Shop巴西站美妆增151% 直播GMV增161倍”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-18-8",
       "sector": "品牌出海",
       "title": "亚马逊全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略",
       "source": "全球定制网",
@@ -97,31 +108,23 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-17-8",
+      "id": "rss-2026-12-18-9",
       "sector": "品牌出海",
-      "title": "Meta 三平台全球宕机 Instagram 美国故障超 3.4 万条 跨境广告投放受影响",
+      "title": "黑五网一线上消费整体增长 部分品牌广告转化承压",
       "source": "全球定制网",
-      "date": "2026/12/15",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TaHlYclRTbU5pUXRmLS00Tlo4QUwzZ19hdXpwMEExX1IzTy1iOGdCUXF2V01hTzhYZlNWVmhrTV92NmZCUS1kWDhQUnMwUQ?oc=5",
-      "summary": "全球定制网发布了与“Meta 三平台全球宕机 Instagram 美国故障超 3.4 万条 跨境广告投放受影响”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "date": "2026/12/18",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01YW51SU5oLVlBQXo3RWNSNTRnX1dZREY2WXpSQklWOU5UNlRLWWFIbkw5OVpVcnhRZUtiTUNRTW53MktwT2JvdUxqZnAtX1U?oc=5",
+      "summary": "全球定制网发布了与“黑五网一线上消费整体增长 部分品牌广告转化承压”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "中"
-    },
-    {
-      "id": "rss-2026-12-17-9",
-      "sector": "品牌出海",
-      "title": "喜讯！枫筝国际巴西物流+海外仓一站式服务正式启幕！",
-      "source": "雨果跨境",
-      "date": "2026/12/16",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sV1E5Z3N2SUxnbFJ0YzNmNm9CV2x1MTRWVEJlTS14c3Bjbi0yWEZsNll3d2x2TkVvcTJVTmZtNUJJOTFZR0lyb29FYlZpQlE?oc=5",
-      "summary": "雨果跨境发布了与“喜讯！枫筝国际巴西物流+海外仓一站式服务正式启幕！”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "中"
+      "importance": "高"
     }
   ],
   "meta": {
     "engine": "Google News RSS + keyword scoring",
-    "warningCount": 0,
-    "warnings": []
+    "warningCount": 2,
+    "warnings": [
+      "个护美妆快消｜美妆 化妆品 个护 日化 FMCG：HTTP 429",
+      "电商｜天猫 京东 抖音电商 小红书 Amazon Shopify TikTok Shop：HTTP 429"
+    ]
   }
 }
