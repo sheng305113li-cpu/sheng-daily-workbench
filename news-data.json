@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T05:04:03.918Z",
-  "date": "2026/12/19",
+  "generatedAt": "2026-12-20T04:54:03.664Z",
+  "date": "2026/12/20",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
-  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“品牌出海与本地化”，在已收录标题中出现8次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
+  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“品牌出海与本地化”，在已收录标题中出现9次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
-    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现8次。",
-    "今日高频主题为“渠道与电商平台”，在已收录标题中出现7次。",
+    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现9次。",
+    "今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。",
     "今日高频主题为“财报与增长”，在已收录标题中出现4次。",
     "电商今日收录3条，是本次更新中动态最集中的赛道。",
     "本次内容来自公开 RSS 聚合，重要决策前应打开原文核对完整背景、数据口径与发布日期。"
@@ -21,7 +21,7 @@
   ],
   "items": [
     {
-      "id": "rss-2026-12-19-1",
+      "id": "rss-2026-12-20-1",
       "sector": "电商",
       "title": "TikTok Shop美区黑五生意增长84%，兴趣电商为卖家出海增加确定性",
       "source": "电商派",
@@ -32,7 +32,7 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-19-2",
+      "id": "rss-2026-12-20-2",
       "sector": "电商",
       "title": "TikTok Shop美区黑五再创新高！内容电商vs传统电商，卖家该如何抉择？",
       "source": "全球定制网",
@@ -43,18 +43,29 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-19-3",
+      "id": "rss-2026-12-20-3",
       "sector": "电商",
-      "title": "2026延边电商“新势力”矩阵启动-中国吉林网",
-      "source": "第一新闻",
-      "date": "2026/12/18",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HYzg3c3ZJVkVQU0RZTm9nbUhJOVdINUF0Rk80Yk8tX3oyV3lJdDZqZGo5UlpfMGlJdHJJSmJoLVYtTTNGNTlHZk1HOVlQZ2xYbWZiMEJLUWVQemhhbjYzTF9jaFdqZw?oc=5",
-      "summary": "第一新闻发布了与“2026延边电商“新势力”矩阵启动-中国吉林网”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "汽车直播间落户黄陂惠民车展、年货特产一站搞定- 湖北日报新闻客户端",
+      "source": "湖北日报传媒集团",
+      "date": "2026/12/19",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rMC04UWxRS3g0ZGw3bU43c1Y4MUlSSEp1NlBOcVVMcXBXMDRWam9OWl9yUUk4SWJkbXZRM25mcVdFUDVmOXduekVBWmNGWGZEUDBnWkZiRl8?oc=5",
+      "summary": "湖北日报传媒集团发布了与“汽车直播间落户黄陂惠民车展、年货特产一站搞定- 湖北日报新闻客户端”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "中"
+    },
+    {
+      "id": "rss-2026-12-20-4",
+      "sector": "运动服饰",
+      "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？_国内经济",
+      "source": "证券之星",
+      "date": "2026/12/19",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xeklFV1MwQW1md0dIakpNTW5jUmdEYW5McF9HcEJDdExXVU1Ea21zbkFYTjA0a0pPZzJDTk1fcWt3R2hkZDNQcGRBNW5sTGhESmxQNzRBdEhULV9iaHctODg5dGw?oc=5",
+      "summary": "证券之星发布了与“XT-6之外，萨洛蒙下一阶段增长靠什么？_国内经济”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-19-4",
+      "id": "rss-2026-12-20-5",
       "sector": "运动服饰",
       "title": "Nike 最新季报：全球营收同比跌11%，大中华区线上渠道深度调整",
       "source": "华丽志",
@@ -62,10 +73,10 @@
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1XSG1XU0hVMTREZWRCV3BqMWU1cGFvV1kwYld0QmF1R0g0UklnLXR6SVNFcTRXVEJodW9zaFdhUEo?oc=5",
       "summary": "华丽志发布了与“Nike 最新季报：全球营收同比跌11%，大中华区线上渠道深度调整”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
-      "importance": "高"
+      "importance": "中"
     },
     {
-      "id": "rss-2026-12-19-5",
+      "id": "rss-2026-12-20-6",
       "sector": "运动服饰",
       "title": "风尚｜从户外到城市 SALOMON玩转日常穿搭",
       "source": "China Press",
@@ -73,21 +84,21 @@
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRHJJV2dGRlYtM1E1TWNTU2REWW5VdFEtcG1IZERsYjNTa0ViZjMyZkFfUFZZcTZnWWpBVkRHUWtDREk0M0lVZXU4dlIxelJ4bTRPdlhtTGJ0aFZuV09KcV8wT3JOYjVDVUg3NWs0TVB6NjhUbFMxczl2SzJDTEg4Wk9SS0s1UVlSZXl0aGpCR0JOSGpQY2xMdlpaWjhGRklQYUo2UlZaX2lvQ01qN19BanJNZS1kR0NpanBjVVcxOVc4bHctN2ZrY0g5dlpqQVpEMzBVMnBpcHdyMk83YnpsOE5PU2cwbkdkUHF0b0tvbnZIZEpxbTFVZHFCOVlhbk1WaWtINjE4bkxhMGFwdjlKYg?oc=5",
       "summary": "China Press发布了与“风尚｜从户外到城市 SALOMON玩转日常穿搭”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
-      "importance": "高"
+      "importance": "中"
     },
     {
-      "id": "rss-2026-12-19-6",
-      "sector": "运动服饰",
-      "title": "耐克老兵上任第一刀，lululemon 放弃 “从头到脚” 的野心",
-      "source": "野马财经",
-      "date": "2026/12/18",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tYy1ZM3JNeUZ4ajhnM1RNWFFRUHFyR2ZOQ1ZyY0d6cDZkWk9fMnY0OWQzcVBEZTR1TnZ6NDFJdUhacEcxN3RyQTIyMmdrNFJrQjNFTUMyMzR4czRqRzc5dkN3?oc=5",
-      "summary": "野马财经发布了与“耐克老兵上任第一刀，lululemon 放弃 “从头到脚” 的野心”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
-      "importance": "高"
+      "id": "rss-2026-12-20-7",
+      "sector": "品牌出海",
+      "title": "三家长沙企业登福布斯出海榜单-掌上长沙",
+      "source": "长沙晚报",
+      "date": "2026/12/19",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QOFphZENmVW1XWTd6Njc5MXozYndqVHluYUlmY2RvdWRnWHFUZy01enhKZ1hJM1hFLVJUalVfNTMyWlBsbTF0UGtaQ21JczkzaUllSk1MemY5U09HTGxkMG1R?oc=5",
+      "summary": "长沙晚报发布了与“三家长沙企业登福布斯出海榜单-掌上长沙”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "中"
     },
     {
-      "id": "rss-2026-12-19-7",
+      "id": "rss-2026-12-20-8",
       "sector": "品牌出海",
       "title": "亚马逊全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略",
       "source": "全球定制网",
@@ -95,27 +106,16 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByeHJ5TG1PbUt6WHUzQTZtR0plVE0tWVF0OUx5eF84SFNfb1pvQWU3SmxJeTNPMFBKVmcxU0hqemxrVzdzeDk5WnNxdEw1QQ?oc=5",
       "summary": "全球定制网发布了与“亚马逊全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
+      "importance": "中"
     },
     {
-      "id": "rss-2026-12-19-8",
+      "id": "rss-2026-12-20-9",
       "sector": "品牌出海",
-      "title": "最低10%成功率？工厂转型跨境电商的试错与新生",
-      "source": "亿邦动力网",
+      "title": "亚马逊还是TikTok Shop？本质是两种\"人\"的选择题",
+      "source": "雨果跨境",
       "date": "2026/12/18",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53WG1KZm1lSmlkSnpfZVdfYjhJT3pvMTFLU0VPMkFYcmJQbkQtOEpfQl9pS05vamcxeTE0M0hkVzQ3Y0lhM0k0VGdTRldwb2Fmb1BsbEh3?oc=5",
-      "summary": "亿邦动力网发布了与“最低10%成功率？工厂转型跨境电商的试错与新生”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-19-9",
-      "sector": "品牌出海",
-      "title": "黑五网一线上消费整体增长 部分品牌广告转化承压",
-      "source": "全球定制网",
-      "date": "2026/12/18",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01YW51SU5oLVlBQXo3RWNSNTRnX1dZREY2WXpSQklWOU5UNlRLWWFIbkw5OVpVcnhRZUtiTUNRTW53MktwT2JvdUxqZnAtX1U?oc=5",
-      "summary": "全球定制网发布了与“黑五网一线上消费整体增长 部分品牌广告转化承压”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOeUVrcW55Yy1VM256SWlOdk5lMnYxckJiVFdqcXdMY2NTSG1YcHRhMmN0ZGZBX25GZ3ZzVXY0M0ZIeHQwUkVoYXctM0w?oc=5",
+      "summary": "雨果跨境发布了与“亚马逊还是TikTok Shop？本质是两种\"人\"的选择题”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "中"
     }
