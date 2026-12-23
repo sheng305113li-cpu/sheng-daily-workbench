@@ -1,19 +1,18 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T06:39:57.626Z",
-  "date": "2026/12/22",
+  "generatedAt": "2026-12-23T05:55:39.495Z",
+  "date": "2026/12/23",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
-  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“品牌出海与本地化”，在已收录标题中出现9次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
+  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现8次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
-    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现9次。",
-    "今日高频主题为“渠道与电商平台”，在已收录标题中出现7次。",
-    "今日高频主题为“财报与增长”，在已收录标题中出现6次。",
+    "今日高频主题为“渠道与电商平台”，在已收录标题中出现8次。",
+    "今日高频主题为“品牌出海与本地化”，在已收录标题中出现7次。",
+    "今日高频主题为“财报与增长”，在已收录标题中出现3次。",
     "电商今日收录3条，是本次更新中动态最集中的赛道。",
     "本次内容来自公开 RSS 聚合，重要决策前应打开原文核对完整背景、数据口径与发布日期。"
   ],
   "recommendedActions": [
-    "优先阅读财报或业绩类新闻，记录增长来源、渠道变化与管理层措辞，训练商业分析能力。",
     "从“高”重要度内容中选1条，记录其对品牌、渠道、内容或转化的影响，积累面试可用行业观点。",
     "打开与你目标公司或平台相关的原文，提炼“发生了什么—为什么重要—我会怎么做”三段式笔记。",
     "将今日新闻标题和链接复制到 ChatGPT，要求结合你的 Brand、E-commerce、Digital Marketing 与 Overseas Marketing 求职方向做深度小结。",
@@ -21,29 +20,29 @@
   ],
   "items": [
     {
-      "id": "rss-2026-12-22-1",
+      "id": "rss-2026-12-23-1",
       "sector": "电商",
-      "title": "罗永浩新直播电商公司“拾字路口”开启招聘 涉及选品、主播、商务等岗位",
+      "title": "AI+直播电商盘点： 从“AI主播”到全链路智能",
+      "source": "搜狐网",
+      "date": "2026/12/23",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVR6Q3BteUV1cnp2WEJiVUozU2RsRUl0Qm9pSXZ5X1hHMHdib2s4amNMM0tTQWZEUk1VNlhRdEZlLVBqUUpzbVhnMi1KTzg3dUFhSm5uUVJBS25kb2M1LUhObDNBRGVUbTRNaEhFMjBuSi1zY2d3UFRSRzRCTVlXOEtQakVlWFJpU2Q1YQ?oc=5",
+      "summary": "搜狐网发布了与“AI+直播电商盘点： 从“AI主播”到全链路智能”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-23-2",
+      "sector": "电商",
+      "title": "京东春晓计划公布2026年新商家扶持进展：新入驻商家数同比增长30%",
       "source": "网经社",
-      "date": "2026/12/21",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4NXJxckFDR0xvbjhtRjg2YWNzTFVqZzRBbWE1Xy1SRFdvcnJfeEs1WTFWV04xYkpPNF84d3ByN3ZXWHBLSXI3RGp3VDVxeGRTN2VN?oc=5",
-      "summary": "网经社发布了与“罗永浩新直播电商公司“拾字路口”开启招聘 涉及选品、主播、商务等岗位”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "date": "2026/12/22",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSEFEbklKeWIwN00tekZRdkdtOHRtNV8tU2x1RTZzcVVqZl9xVnR1REZBTjFFdUNVNXFwWHlXaFVxY3VYYm9jcmVvSW00aWQyQllz?oc=5",
+      "summary": "网经社发布了与“京东春晓计划公布2026年新商家扶持进展：新入驻商家数同比增长30%”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-22-2",
-      "sector": "电商",
-      "title": "TikTok Shop美区黑五生意增长84%，兴趣电商为卖家出海增加确定性",
-      "source": "电商派",
-      "date": "2026/12/18",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTkQ4ZFdPSjZQMUFwTFpvMHFmRkN3SXdtcEM1U3FYQ2k5aThNbEFYeUFGTnp6VWFOa1NXRzUwZFZ3Q0tRUURIUXFOcGo3a1VYaTd2dV9wV05RbzFvS2tqMQ?oc=5",
-      "summary": "电商派发布了与“TikTok Shop美区黑五生意增长84%，兴趣电商为卖家出海增加确定性”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-22-3",
+      "id": "rss-2026-12-23-3",
       "sector": "电商",
       "title": "社交视频与电商应用拓展，全球便携式环形补光灯市场有望增长至2035年 - 新闻和统计",
       "source": "IndexBox",
@@ -54,7 +53,7 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-22-4",
+      "id": "rss-2026-12-23-4",
       "sector": "运动服饰",
       "title": "全球防水儿童运动鞋市场展望：电商拓宽选购渠道，市场增长至2035年 - 新闻和统计",
       "source": "IndexBox",
@@ -65,51 +64,40 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-22-5",
+      "id": "rss-2026-12-23-5",
       "sector": "运动服饰",
       "title": "安踏、李宁们的ESG实践：链主赋能、产品破局、数字化驱动",
       "source": "搜狐网",
       "date": "2026/12/21",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTBEbG5MeXJhUy1qZDd6WmMyV1pmZl8xYXhXSklhSGdiUEpNQW9Gc3pPS01GZGJkczVyX2dUWnZNeS1rZGtVeVY2T0VrZ0oyVGNBQ2x3a0NLSEZxU3hSc2NYYTBjdWVxd3pyUjZGa3hla2RVWHhsMjVTalQ2WnBwWUx1ZHpGU01S?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82RTh0VTc2YU91M3R6NzZFV3E4aXNRWUpmeWNWa1FKT3EzaTkwTFJQTk5XMVc1VTRNT3d0UU9BZ3loS0RMaWV1YS11Wk1uUmxoa2c?oc=5",
       "summary": "搜狐网发布了与“安踏、李宁们的ESG实践：链主赋能、产品破局、数字化驱动”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-22-6",
-      "sector": "运动服饰",
-      "title": "耐克中国市场营收暴跌29%，连续十个季度下滑，全球运动品牌巨头的复苏之路为何如此艰难？",
-      "source": "FX168财经",
-      "date": "2026/12/21",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVjRkR0RDdk9LQ3FnMHcyOXI5TnVBNFozMmM0VGhhYjhKc091TDhwcEdLellFM194Rm4tNHZJdnY4SUdHUWJWdXVKVVROUDRoUGltWGgwcnBVSnFtUTVpNDZ3QmJZR2ktYzAwWnNjNnk3VDhhTjBJc3VvNF9aUlNpUHFuV2k?oc=5",
-      "summary": "FX168财经发布了与“耐克中国市场营收暴跌29%，连续十个季度下滑，全球运动品牌巨头的复苏之路为何如此艰难？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "中"
     },
     {
-      "id": "rss-2026-12-22-7",
-      "sector": "品牌出海",
-      "title": "Yandex Ads中国广告主投放增1.6倍 首超俄本土头部",
-      "source": "全球定制网",
+      "id": "rss-2026-12-23-6",
+      "sector": "运动服饰",
+      "title": "安踏的长期主义都落在了“好商品”上",
+      "source": "Jiemian.com",
       "date": "2026/12/22",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hLTA3WHh4cnZlOTlWUUZMdXhUVkN5N1ZOcDJyQ2Z2ckZTUUVwRHVOX2VvRTlEc2tTQWU1OHJ0Z3ZrTFBoMHo5TTdBcjREdHM?oc=5",
-      "summary": "全球定制网发布了与“Yandex Ads中国广告主投放增1.6倍 首超俄本土头部”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKUTVCQzEwQjczUmp5TEI2alRLMU5pckdkWnZoNEJJcDRZSUd6LWdvZDhvc0FJdDl4Y3VaNTZwRE1JaThndDQ3ZG5jd3kxSGFXTGVwb3JB?oc=5",
+      "summary": "Jiemian.com发布了与“安踏的长期主义都落在了“好商品”上”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
+      "importance": "中"
     },
     {
-      "id": "rss-2026-12-22-8",
+      "id": "rss-2026-12-23-7",
       "sector": "品牌出海",
-      "title": "一支单色眼影撬动30亿：国货彩妆出海，赢在反常识",
-      "source": "白鲸出海",
-      "date": "2026/12/21",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yb0Z1RGtFQ002d3JneEV0bS0yZGNoR0xaenhRS05kVnl6UVR1MENKcEd1TTJlYUdDOUNIY0ZvbTZtUXFLRjZZem82MHg?oc=5",
-      "summary": "白鲸出海发布了与“一支单色眼影撬动30亿：国货彩妆出海，赢在反常识”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "title": "TikTok Shop开放日本法人直开美国跨境店模式",
+      "source": "全球定制网",
+      "date": "2026/12/23",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IOW9nM0RPbUZ1cjFZUlBwSW9ibk8xRlRiWDEzNXBrdTRhWVRXb0VSNkNaLWRzOEpIcmpvX0p1aUpzNXhpVUs0bFVaeUMzMzA?oc=5",
+      "summary": "全球定制网发布了与“TikTok Shop开放日本法人直开美国跨境店模式”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-22-9",
+      "id": "rss-2026-12-23-8",
       "sector": "品牌出海",
       "title": "生态协同赋能企业出海,百思特咨询与苏宁易购出海战略及跨境电商双项目正式启动",
       "source": "Jiemian.com",
@@ -118,13 +106,22 @@
       "summary": "Jiemian.com发布了与“生态协同赋能企业出海,百思特咨询与苏宁易购出海战略及跨境电商双项目正式启动”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "中"
+    },
+    {
+      "id": "rss-2026-12-23-9",
+      "sector": "品牌出海",
+      "title": "法国11月89%网民逛综合电商 黑五访客2690万",
+      "source": "全球定制网",
+      "date": "2026/12/23",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WYVZRcXdUa3QwcE85T2RDcDBSeVF5S09xR1g5MG9RSG8tYTI5NC0wZkxBMkpRYUpSclcwX051SVFTQmV0Mi1aTGVjRnNWUDQ?oc=5",
+      "summary": "全球定制网发布了与“法国11月89%网民逛综合电商 黑五访客2690万”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "中"
     }
   ],
   "meta": {
     "engine": "Google News RSS + keyword scoring",
-    "warningCount": 1,
-    "warnings": [
-      "个护美妆快消｜L'Oréal Estée Lauder P&G Unilever Shiseido Coty 珀莱雅 华熙生物：HTTP 429"
-    ]
+    "warningCount": 0,
+    "warnings": []
   }
 }
