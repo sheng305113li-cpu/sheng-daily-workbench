@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T05:58:22.645Z",
-  "date": "2026/12/24",
+  "generatedAt": "2026-12-25T05:54:55.545Z",
+  "date": "2026/12/25",
   "timezone": "Asia/Shanghai",
   "model": "free-rss-rule-engine-v1",
-  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
+  "summary": "今日自动收录9条行业动态，分布为电商3条、运动服饰3条、品牌出海3条。规则引擎基于发布时间、关键词匹配和来源优先级完成筛选与去重。今日高频主题为“渠道与电商平台”，在已收录标题中出现7次。。建议把本页作为每日5分钟信息入口，涉及重大求职或营销判断时，再将原文复制给 ChatGPT 做深度分析。",
   "keySignals": [
-    "今日高频主题为“渠道与电商平台”，在已收录标题中出现6次。",
+    "今日高频主题为“渠道与电商平台”，在已收录标题中出现7次。",
     "今日高频主题为“新品与品牌营销”，在已收录标题中出现4次。",
     "今日高频主题为“品牌出海与本地化”，在已收录标题中出现4次。",
     "电商今日收录3条，是本次更新中动态最集中的赛道。",
@@ -20,7 +20,18 @@
   ],
   "items": [
     {
-      "id": "rss-2026-12-24-1",
+      "id": "rss-2026-12-25-1",
+      "sector": "电商",
+      "title": "2027年农历新年购物季在电商平台上提前拉开帷幕。",
+      "source": "Vietnam.vn",
+      "date": "2026/12/24",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWpFZjUxQy1jZk5ISk5yRkZVZjN0alBKdDJkSGRKRFdIcC1sWUZPWUxLVUlESFlEdk9xYTM3b08xS0x2TW9LSlJVaHBSNHdNdWFYNXdJU0RIbmRLOVRwMnR2RzhMcU5wSHMtQ0RJTERNei1oYVh4RFNqaVBKcFRGVXFreG1VeGl4MzZCNXo2SG8?oc=5",
+      "summary": "Vietnam.vn发布了与“2027年农历新年购物季在电商平台上提前拉开帷幕。”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-25-2",
       "sector": "电商",
       "title": "AI+直播电商盘点： 从“AI主播”到全链路智能",
       "source": "搜狐网",
@@ -31,29 +42,18 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-24-2",
+      "id": "rss-2026-12-25-3",
       "sector": "电商",
-      "title": "杭州电商品牌全案公司合作实力参考",
-      "source": "微博",
-      "date": "2026/12/24",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUZ3MFFTUDNMSTk4OUJ1RnJSenNpcEVlZFd4c1ZzdHBvLWJoRk52RGFKYkVud0RHTENvS2E4RzF4LTlubUV5RHV5NHZJQVhWc3lPSE96THFBdTV5TnFycDZVS0ctQ0M1VGRQbzBiQlliOF9LZlRWVTBsLVN5V3drd2tiMHg?oc=5",
-      "summary": "微博发布了与“杭州电商品牌全案公司合作实力参考”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-24-3",
-      "sector": "电商",
-      "title": "东南亚内容电商GMV占比升至37% 佣金制让创作者成为编外销售- 业界",
+      "title": "零售日报：京东年货节50天周期四大玩法瞄准商家投放效率- 栏目",
       "source": "亿邦动力网",
-      "date": "2026/12/23",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZnEwakhlUnhkOUYtWGJRd3FQNGxmenpGcDhESExtQzZDcWh1VFEwMHNSVmRnTDBYMENxR05YaWpJTEpYU1I1dlVwQUsxS0dHazkwdHhB?oc=5",
-      "summary": "亿邦动力网发布了与“东南亚内容电商GMV占比升至37% 佣金制让创作者成为编外销售- 业界”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "date": "2026/12/24",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hU0xsaWhuZGxhSFZEODVPT3NCTzhVd0FFSWszdkRHSU9YUnFLM1lLVkJUbE5tUnZDblNpT25zdkNnTUdkUS1FQzBvR2llX0JBdW02NVNR?oc=5",
+      "summary": "亿邦动力网发布了与“零售日报：京东年货节50天周期四大玩法瞄准商家投放效率- 栏目”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察平台规则、流量、转化、零售媒体和内容电商变化，为 E-commerce 与 Digital Marketing 判断提供线索。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-24-4",
+      "id": "rss-2026-12-25-4",
       "sector": "运动服饰",
       "title": "尖沙咀马拉松圣诞开仓！Nike/adidas/New Balance低至2折 $10起入手运动用品/服饰/波鞋/泳装",
       "source": "星島頭條",
@@ -64,7 +64,7 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-24-5",
+      "id": "rss-2026-12-25-5",
       "sector": "运动服饰",
       "title": "不止联名溢价：运动品牌跨界温柔革新并释放长期力量",
       "source": "财联社",
@@ -75,46 +75,46 @@
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-24-6",
+      "id": "rss-2026-12-25-6",
       "sector": "运动服饰",
-      "title": "lululemon 运动鞋特价| Wildfeel 越野跑鞋$99(原$208) 低至4折！男女款都有码",
-      "source": "dealmoon.ca",
+      "title": "ASICS 携手余文乐带来三方联名",
+      "source": "SocialBeta",
       "date": "2026/12/24",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUFZbW1KZVd4WDhqalBGbU0tUFg0MU15Qzd1dkVhM1ZnTFZWWjk1eDFGRnlBQWFHbEJWNzJJTGM2d1lyYUNma3E2WFg1RkZrd2p5U0JZVDlvYUlhdGpXeDhZeklSak5KMGtlMEgzVnVHTEpvYXZwdG5zUXVFMW5HeV9aREpDM0F6?oc=5",
-      "summary": "dealmoon.ca发布了与“lululemon 运动鞋特价| Wildfeel 越野跑鞋$99(原$208) 低至4折！男女款都有码”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lOEdEdmcwNXo0bGFiTTVta2xreS1KMWRrNWNXTnlOSU9rTFc0aDAwREU1Y29kY2xIYTY4NEhIUTQ5RDZlVTVvLTBOWUJBQQ?oc=5",
+      "summary": "SocialBeta发布了与“ASICS 携手余文乐带来三方联名”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于跟踪运动户外品牌的产品、会员、渠道和 Campaign 动作，与你已有运动品牌经历形成连接。",
       "importance": "高"
     },
     {
-      "id": "rss-2026-12-24-7",
-      "sector": "品牌出海",
-      "title": "TikTok Shop发布东南亚跨境卖家处置政策账号健康分归零将撤销电商权限- 快讯",
-      "source": "亿邦动力网",
-      "date": "2026/12/23",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85MEhxTUJzOWExcmdUUGpvQ2N3cUwxTVRYWll4NElmamJPSUFpSGdQbjZJOFRCelNaRkwxa0F4WmdNVzhLZ09zR2hUS1l1aDVHbTJ6ODk4QVg?oc=5",
-      "summary": "亿邦动力网发布了与“TikTok Shop发布东南亚跨境卖家处置政策账号健康分归零将撤销电商权限- 快讯”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-24-8",
-      "sector": "品牌出海",
-      "title": "TikTok Shop开放欧洲12国站点 领航计划推10亿激励",
-      "source": "全球定制网",
-      "date": "2026/12/24",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aMF82R0lobVZXSUJ0Yl9zRmhfbXV1aW9jN05rbVhKSGE5TXZmZnVnMDlzS2JmY3hZVndlb3RUS3pPem5reXk2ZWYySzZlVDQ?oc=5",
-      "summary": "全球定制网发布了与“TikTok Shop开放欧洲12国站点 领航计划推10亿激励”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
-      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
-      "importance": "高"
-    },
-    {
-      "id": "rss-2026-12-24-9",
+      "id": "rss-2026-12-25-7",
       "sector": "品牌出海",
       "title": "跨境电商加码AI，新的增量在哪里？",
-      "source": "富途牛牛",
+      "source": "白鲸出海",
+      "date": "2026/12/24",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84S3hjNEItVHRlMm1PZW9fT0U4R2k3MTNfMTdWNDFZZWprZ1F4LWVJZXlWTDJlMXZqZmw3NkNPZDJJUHRodjZSdjh6Nzc?oc=5",
+      "summary": "白鲸出海发布了与“跨境电商加码AI，新的增量在哪里？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-25-8",
+      "sector": "品牌出海",
+      "title": "俄罗斯征境外网店增值税 独立站须前置配置本地化服务",
+      "source": "全球定制网",
+      "date": "2026/12/25",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44YU1KQ0w3R1ZyQmMtUDVTMEpycGQxQlRmeG9GV2wxRWwxZFZYOTFiMGxXWENHQnhDcHdyOWFoQTFEN1VaUk5LYXgxT3N2YUU?oc=5",
+      "summary": "全球定制网发布了与“俄罗斯征境外网店增值税 独立站须前置配置本地化服务”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
+      "importance": "高"
+    },
+    {
+      "id": "rss-2026-12-25-9",
+      "sector": "品牌出海",
+      "title": "跨境有界，增长无界：一场深圳峰会拆解中国品牌出海的 2027 解法",
+      "source": "凤凰网科技",
       "date": "2026/12/23",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JRlNDUk1JQzMwX3lSNkI1bUh3Z3R4YlIzQjlnQTZxUHpDZTZuaTY5MHE3RjQxWkY3RUoybGhpNHN4VDRDbFBtU2VjbXpmQUtn?oc=5",
-      "summary": "富途牛牛发布了与“跨境电商加码AI，新的增量在哪里？”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IemlFdFA2a1JPTDJPcEZTS2FTTnNMcnJOS2tsVHl5MnM4TVhmdGJ4QXh4YUNuZzdqRmU5MjNXdFdNNHltY3JjdVp2VHc?oc=5",
+      "summary": "凤凰网科技发布了与“跨境有界，增长无界：一场深圳峰会拆解中国品牌出海的 2027 解法”相关的动态。该条目由 RSS 规则引擎依据发布时间、关键词和来源进行筛选；请打开原文确认具体数据、背景及企业表述。",
       "relevance": "可用于观察跨境渠道、海外本地化、DTC 与全球营销方法，为 Overseas Marketing 求职和案例分析积累素材。",
       "importance": "高"
     }
